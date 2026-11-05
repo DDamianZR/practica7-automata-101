@@ -1,11 +1,7 @@
 // node tests/fsm.test.mjs
 import { run, acepta, estadoFinal, siguiente, siguienteEcuaciones, NOMBRES } from '../js/fsm.js';
+import { CASOS } from '../js/casos.js';
 
-export const CASOS = [
-  ['101', true, 3], ['1101', true, 3], ['1010', true, 3], ['100', false, 0],
-  ['111', false, 1], ['010', false, 2], ['1001', false, 1], ['0101', true, 3],
-  ['11001011', true, 3], ['', false, 0],
-];
 
 let fallos = 0;
 const ok = (cond, msg) => { if (!cond) { fallos++; console.error('FALLO:', msg); } };
