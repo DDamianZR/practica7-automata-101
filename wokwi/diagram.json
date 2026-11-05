@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Práctica 7",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn0", "top": -80, "left": 180, "attrs": { "color": "black", "label": "0" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": -80, "left": 260, "attrs": { "color": "black", "label": "1" } },
+    { "type": "wokwi-pushbutton", "id": "btnr", "top": -80, "left": 340, "attrs": { "color": "red", "label": "RST" } },
+    { "type": "wokwi-led", "id": "led0", "top": -170, "left": 180, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "led1", "top": -170, "left": 240, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-led", "id": "led2", "top": -170, "left": 300, "attrs": { "color": "blue" } },
+    { "type": "wokwi-led", "id": "led3", "top": -170, "left": 360, "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "r0", "top": -120, "left": 170, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -120, "left": 230, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": -120, "left": 290, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": -120, "left": 350, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    ["uno:2", "btn0:1.l", "orange", []], ["btn0:2.r", "uno:GND.1", "black", []],
+    ["uno:3", "btn1:1.l", "purple", []], ["btn1:2.r", "uno:GND.1", "black", []],
+    ["uno:4", "btnr:1.l", "magenta", []], ["btnr:2.r", "uno:GND.1", "black", []],
+    ["uno:8", "r0:1", "red", []], ["r0:2", "led0:A", "red", []], ["led0:C", "uno:GND.2", "black", []],
+    ["uno:9", "r1:1", "yellow", []], ["r1:2", "led1:A", "yellow", []], ["led1:C", "uno:GND.2", "black", []],
+    ["uno:10", "r2:1", "blue", []], ["r2:2", "led2:A", "blue", []], ["led2:C", "uno:GND.2", "black", []],
+    ["uno:11", "r3:1", "green", []], ["r3:2", "led3:A", "green", []], ["led3:C", "uno:GND.2", "black", []]
+  ],
+  "dependencies": {}
+}
